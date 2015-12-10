@@ -1,5 +1,5 @@
 
-#Datas (Iterações e seu respectivos gerentes, Apresentação)
+#Datas das Apresentações e Iterações (com seu respectivos gerentes)
 
 1ª iteração  **10/12 - 24/12** _Gerente_: Daniel  
 2ª iteração  **25/12 - 07/01** _Gerente_: Gabriel  
