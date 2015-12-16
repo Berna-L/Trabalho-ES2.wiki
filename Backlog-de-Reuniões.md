@@ -13,4 +13,5 @@ _Pontos para a próxima reunião:_
 1. Verificação da expansão de requisitos feita por cada integrante do grupo  
 2. Verificação/Criação de um modelo geral com base nas especificações dos requisitos.  
 3. Redistribuição, se necessário, dos pontos de cada requisito.  
-4. Distribuição inicial dos requisitos pelas iterações.
+4. Distribuição inicial dos requisitos pelas iterações.  
+5. Elaborar WBS parcial
