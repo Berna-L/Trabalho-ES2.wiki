@@ -14,4 +14,20 @@ _Pontos para a próxima reunião:_
 2. Verificação/Criação de um modelo geral com base nas especificações dos requisitos.  
 3. Redistribuição, se necessário, dos pontos de cada requisito.  
 4. Distribuição inicial dos requisitos pelas iterações.  
-5. Elaborar WBS parcial
+5. Elaborar WBS parcial  
+  
+***  
+  
+### Reunião 17/12/15  
+* Estiveram presentes todos os integrantes do grupo.
+* Foram apresentadas as especificações dos requisitos por cada um de seus responsáveis.  
+* Foi detectado uma inconsistência na distribuição dos requisitos por membro de equipe nos meios de comunicação GitHub e Grupo do Facebook. (Gerente Daniel)  
+* O membro de equipe Romulo não pôde apresentar sua especificação dos requisitos na reunião por problemas de recursos. Ficou acordado que iria disponibilizar o mesmo até o dia seguinte (18/12/15)  
+* Alguns pontos foram redistribuídos entre os requisitos, com base nas especificações dos mesmos.  
+* Foi construída uma WBS parcial do projeto, baseado em produto.  
+* Foi realizada uma distribuição prévia dos requisitos por iteração.  
+* Faltaram a construção de um modelo geral da aplicação e a prototipagem do mesmo, a ser concluído até o fim da iteração.  
+  
+_Pontos para a próxima reunião:_  
+  
+1. Início da codificação do sistema.  
