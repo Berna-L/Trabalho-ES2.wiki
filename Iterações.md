@@ -25,7 +25,10 @@
   
                1. Autenticação do Cliente  
                2. Realização de Saque  
-               3. Realização de Depósito  
+               3. Realização de Depósito
+               4. Burndown
+               5. Gráfico de Gantt
+               6. SPI / CPI
                
 
 ***  
