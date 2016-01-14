@@ -31,3 +31,16 @@ _Pontos para a próxima reunião:_
 _Pontos para a próxima reunião:_  
   
 1. Início da codificação do sistema.  
+
+### Reunião 14/01/16
+* Os integrantes Daniel e Diego não estiveram presentes na reunião.
+* Foi realizada a conversão dos pontos de esforço por requisito em homem/hora.
+* Foi discutido sobre um problema na modelagem relacionada ao _login_ de um gerente no sistema.
+* Foi discutido a interface do sistema pós-_login_.
+* Foram adicionadas à iteração tarefas de burndown, Gantt e CPI/SPI.
+* Foi discutido o que deve ser apresentado e entregue na apresentação de 20/01/2016.
+
+_Pontos para a próxima reunião:_
+
+1. Pontos finais sobre a apresentação.
+2. Análise parcial da iteração atual.
