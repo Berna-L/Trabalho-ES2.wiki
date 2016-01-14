@@ -7,8 +7,8 @@
   
 **Apresentação da primeira parte!**  _20/01_  
   
-4ª iteração  **21/01 - 04/02** _Gerente_: Rômulo  
-5ª iteração  **05/02 - 16/02** _Gerente_: Bernardo  
+4ª iteração  **21/01 - 04/02** _Gerente_: Bernardo
+5ª iteração  **05/02 - 16/02** _Gerente_: Rômulo
   
 **Apresentação da segunda parte!**  _17/02_  
 6ª iteração  **20/02 - 04/03** _Gerente_: A definir  
