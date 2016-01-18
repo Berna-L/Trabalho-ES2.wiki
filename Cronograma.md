@@ -1,17 +1,19 @@
 
-#Datas das Apresentações e Iterações (com seu respectivos gerentes)
-
+#Datas das Apresentações e Iterações  
+  
+_Obs.: A partir da 3ª iteração a gerência ficou fixa com Daniel._  
+  
 1ª iteração  **10/12 - 24/12** _Gerente_: Daniel  
 2ª iteração  **25/12 - 07/01** _Gerente_: Gabriel  
-3ª iteração  **08/12 - 19/01** _Gerente_: Diego  
+3ª iteração  **08/01 - 19/01** _Gerente_: Diego / Daniel  
   
 **Apresentação da primeira parte!**  _22/01_  
   
-4ª iteração  **21/01 - 04/02** _Gerente_: Bernardo  
-5ª iteração  **05/02 - 16/02** _Gerente_: Rômulo
+4ª iteração  **21/01 - 04/02**   
+5ª iteração  **05/02 - 16/02** 
   
 **Apresentação da segunda parte!**  _17/02_  
-6ª iteração  **20/02 - 04/03** _Gerente_: A definir  
-7ª iteração  **05/03 - 10/03** _Gerente_: A definir  
+6ª iteração  **20/02 - 04/03**   
+7ª iteração  **05/03 - 10/03**  
   
 **Entrega do produto final!**  _11/03_ 
