@@ -5,7 +5,7 @@
 2ª iteração  **25/12 - 07/01** _Gerente_: Gabriel  
 3ª iteração  **08/12 - 19/01** _Gerente_: Diego  
   
-**Apresentação da primeira parte!**  _20/01_  
+**Apresentação da primeira parte!**  _22/01_  
   
 4ª iteração  **21/01 - 04/02** _Gerente_: Bernardo
 5ª iteração  **05/02 - 16/02** _Gerente_: Rômulo
