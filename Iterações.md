@@ -14,22 +14,20 @@
 
 **2ª iteração**  
   
-               1. Criação do CRUD de Clientes  
-               2. Criação do CRUD de Contas  
-               3. Exibição de Saldo  
+              * Redistribuição de tarefas de iteração suprimida. 
                
 
 ***  
   
 **3ª iteração**  
-  
-               1. Autenticação do Cliente  
-               2. Realização de Saque  
-               3. Realização de Depósito
-               4. Burndown
-               5. Gráfico de Gantt
-               6. SPI / CPI
                
+               1. Criação do CRUD de Clientes  
+               2. Criação do CRUD de Contas  
+               3. Exibição de Saldo  
+               4. Burndown  
+               5. Gráfico de Gantt  
+               6. SPI / CPI  
+              
 
 ***  
   
@@ -38,7 +36,9 @@
                1. Emissão de Extrato  
                2. Emissão de Cheques  
                3. Efetuação de Transferências  
-               
+               4. Autenticação do Cliente  
+               5. Realização de Saque  
+               6. Realização de Depósito  
 
 ***    
   
