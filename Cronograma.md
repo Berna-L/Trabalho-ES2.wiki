@@ -7,7 +7,7 @@
   
 **Apresentação da primeira parte!**  _22/01_  
   
-4ª iteração  **21/01 - 04/02** _Gerente_: Bernardo
+4ª iteração  **21/01 - 04/02** _Gerente_: Bernardo  
 5ª iteração  **05/02 - 16/02** _Gerente_: Rômulo
   
 **Apresentação da segunda parte!**  _17/02_  
