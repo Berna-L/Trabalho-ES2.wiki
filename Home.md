@@ -3,6 +3,7 @@ Aqui estão localizados os documentos referentes ao processo de gerenciamento do
 
 [Cronograma](https://github.com/Berna-L/Trabalho-ES2/wiki/Cronograma)  
 [Iterações](https://github.com/Berna-L/Trabalho-ES2/wiki/Itera%C3%A7%C3%B5es)  
+[Riscos](https://github.com/Berna-L/Trabalho-ES2/wiki/Riscos)   
 [Requisitos](https://github.com/Berna-L/Trabalho-ES2/wiki/Requisitos)  
 [Controle de Versão](https://github.com/Berna-L/Trabalho-ES2/wiki/Versionamento)  
 [Função do Gerente](https://github.com/Berna-L/Trabalho-ES2/wiki/Fun%C3%A7%C3%A3o-do-Gerente)  
