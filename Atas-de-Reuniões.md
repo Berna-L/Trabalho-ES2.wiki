@@ -31,7 +31,24 @@ _Pontos para a próxima reunião:_
 _Pontos para a próxima reunião:_  
   
 1. Início da codificação do sistema.  
+  
+***   
+  
+### Reunião 07/01/16
+* O integrante Daniel precisou se ausentar e o integrante Bernardo não pôde comparecer.  
+* As duplas dos times foram definido: TEAM1(Gabriel e Rômulo) , TEAM2(Bernardo e Daniel).  
+* Foram definidas tarefas para serem executadas até o dia 20:  
+       TEAM1: Criação da database, criação de conta, visualização de saldo e interface de criação de cliente(administrador, física, jurídica)  
+       TEAM2: Realização de saque, depósito e autenticação de conta.
+* O gerente ficou com a tarefa de construir o gŕafico de Gannt
+  
+_Pontos para a próxima reunião:_
 
+1. Completar WBS
+2. Definir navegação de interface
+  
+***   
+   
 ### Reunião 14/01/16
 * Os integrantes Daniel e Diego não estiveram presentes na reunião.
 * Foi realizada a conversão dos pontos de esforço por requisito em homem/hora.
