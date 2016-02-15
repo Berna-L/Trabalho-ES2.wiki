@@ -13,7 +13,7 @@ _Obs.: A partir da 3ª iteração a gerência ficou fixa com Daniel._
 5ª iteração  **05/02 - 16/02** 
   
 **Apresentação da segunda parte!**  _17/02_  
-6ª iteração  **20/02 - 04/03**   
-7ª iteração  **05/03 - 10/03**  
+6ª iteração  **18/02 - 03/03**   
+7ª iteração  **04/03 - 15/03**  
   
-**Entrega do produto final!**  _11/03_ 
+**Entrega do produto final!**  _16/03_ 
